@@ -8,6 +8,7 @@ const targetFolders: Record<Target, string[]> = {
   codex: [".agents", "skills"],
   claude: [".claude", "skills"],
   codefree: [".codefree", "skills"],
+  workbuddy: [".workbuddy", "skills"],
 };
 
 export function targetDirectory(projectRoot: string, target: Target): string {
