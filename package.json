@@ -1,6 +1,6 @@
 {
   "name": "@wanghuasuper/hua-skill-cli",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "description": "A terminal skill marketplace for Cursor, Codex, Claude, Codefree, and WorkBuddy projects.",
   "type": "module",
   "bin": {
