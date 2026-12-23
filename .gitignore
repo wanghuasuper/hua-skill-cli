@@ -5,5 +5,6 @@ dist/
 .agents/skills/.hua-installed.json
 .claude/skills/.hua-installed.json
 .codefree/skills/.hua-installed.json
+.workbuddy/skills/.hua-installed.json
 .npm-cache/
 .codefree/
